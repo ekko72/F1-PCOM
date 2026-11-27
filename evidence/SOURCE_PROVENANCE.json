@@ -1,0 +1,65 @@
+{
+  "source_tree": "多麦SE",
+  "source_packages": {
+    "c2_stream": {
+      "path": "主线B_主论文审计P0清债_2026-11-27/c2_stream.py",
+      "sha256": "eeb0b34302aea4f4128ae57f89e3bf8e6f4d2a792eff007b07a9d06c1cee7a16"
+    },
+    "consensus": {
+      "path": "主线B_B-B相干共识与并发故障_2026-11-26/consensus.py",
+      "sha256": "91a552c7053e37cc6b9162ed2c39d6cadc7c638de6af0a89c101dd7a54dcf1b9"
+    },
+    "stream": {
+      "path": "主线B_SPP补测与流式核验_2026-11-27/ext2_stream.py",
+      "sha256": "dcf63cc545896a9ed9cc553c8f894a47866f5770d90c10cc842384db46672f23"
+    },
+    "external": {
+      "path": "主线B_主论文审计P0清债_2026-11-27/external_baselines.py",
+      "sha256": "ac1754d3c9dbde02d7991963cfe131d934025d5c5814a6b9eda0de453ea4f3fc"
+    },
+    "spp": {
+      "path": "主线B_SPP接口与阵风同合同归因_2026-11-27/spp_audit.py",
+      "sha256": "b0a5c10ef6f523eb6a00d1d4bfcbe349a02d437616adab99f9bd8c482b189b09"
+    },
+    "array": {
+      "path": "主线B_工作包C统计与任意麦数_2026-11-26/array_frontend.py",
+      "sha256": "b8e17d4e5c31fee95ebe6596b6272094654e32edb206b87a944167b03af89148"
+    },
+    "outer": {
+      "path": "算法路径二_T1统计更新职责隔离_2026-11-25/execute.py",
+      "sha256": "d6acea134c09003a28b2a6d342d05f00f0249da2018fa782c54b0eb1ca2a3b60"
+    },
+    "wola": {
+      "path": "方向二_参考失效后的连续接管_2026-11-25/run_takeover.py",
+      "sha256": "134716fcc8601ad23097eeb0787baaf5db2a718bba527066658c4b65f5eb7e70"
+    },
+    "consensus_v2_1": {
+      "path": "主线B_B-B_V2.1_最终资格确认_2026-11-26/consensus_v2_1.py",
+      "sha256": "de95035aec88ef4b1ea8747470ed0652e1e00609f208476531a5d468f23b40a7"
+    }
+  },
+  "summary_sources": {
+    "D1": {
+      "path": "主论文_A线_Ext2四格_D3与D1_2026-11-27/D1_SUMMARY.json",
+      "sha256": "0c41e86bc556e0461296406cca40c1a48526539d4c93be382c8b045e5746a158"
+    },
+    "D3": {
+      "path": "主论文_A线_Ext2四格_D3与D1_2026-11-27/D3_SUMMARY.json",
+      "sha256": "a528f839b8be5577e8ffc8d12eb38dddeb7a8a47038244d877470c93745c749c"
+    }
+  },
+  "historical_reports": [
+    {
+      "path": "主线B_SPP补测与流式核验_2026-11-27/结果与论文口径.md",
+      "sha256": "813f141d08ed664cf48433c6775e0126cecfdd673db1920509d64eca77e2d369"
+    },
+    {
+      "path": "主论文_A线_Ext2四格_D3与D1_2026-11-27/结果与论文主张.md",
+      "sha256": "f1b2feef9b0920cd239c3b3f2582e2d548c24f25bdf79e62e1392dbf4dfd569e"
+    },
+    {
+      "path": "主线B_Ext2_XS四格与条件不变性_2026-11-27/条件不变性命题.md",
+      "sha256": "8a8217d797645e86393efb7f2799c54a0ac8c3ee97c15ef0fb530a647374d914"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "D3": {
+    "passed": true,
+    "dataset": "D3",
+    "cases": 450,
+    "counts": {
+      "D3_public_wave": 900,
+      "wave_energy_terms": 14400,
+      "contrast_terms": 17280,
+      "valid_same_D": 3438,
+      "censored_same_D": 162
+    },
+    "max_score_error": 1.9539925233402755e-14,
+    "max_closure_db": 8.881784197001252e-15,
+    "causal_frames_per_arm": 530,
+    "training_updates": 0,
+    "fits": 0,
+    "threshold_tuning": 0,
+    "neural_forwards": 0,
+    "source": {
+      "path": "主论文_A线_Ext2四格_D3与D1_2026-11-27/D3_VERIFY.json",
+      "sha256": "37e6acf3bad31c8d7638fb80462fb8b39ac57b070df2a0df4b77bfa9ba3178ec"
+    }
+  },
+  "D1": {
+    "passed": true,
+    "dataset": "D1",
+    "cases": 270,
+    "counts": {
+      "D1_frozen_entry": 540,
+      "wave_energy_terms": 11700,
+      "contrast_terms": 14040,
+      "valid_same_D": 2850,
+      "censored_same_D": 75
+    },
+    "max_score_error": 1.0658141036401503e-14,
+    "max_closure_db": 4.440892098500626e-15,
+    "causal_frames_per_arm": 530,
+    "training_updates": 0,
+    "fits": 0,
+    "threshold_tuning": 0,
+    "neural_forwards": 0,
+    "source": {
+      "path": "主论文_A线_Ext2四格_D3与D1_2026-11-27/D1_VERIFY.json",
+      "sha256": "598b4a8d18d77dabe312c45cffc289dd928a1524604e55662a9e6d2d7a93b112"
+    }
+  }
+}

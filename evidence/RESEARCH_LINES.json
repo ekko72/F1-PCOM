@@ -1,0 +1,829 @@
+{
+  "A": {
+    "decision": "HOLD",
+    "verification": {
+      "status": "PASS",
+      "decision": "HOLD",
+      "protocol_capacity_gate": {
+        "fixed_N_capacity_pass": false,
+        "joint_truth_capacity_pass": false,
+        "by_oracle": {
+          "O_NZ": {
+            "passed": false,
+            "panels": {
+              "P6_hard_long_ch1": {
+                "passed": false,
+                "metrics": {
+                  "D": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": 4.735095074289403,
+                    "interval": [
+                      4.043206102185849,
+                      5.38906638028362
+                    ]
+                  },
+                  "L": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -14.919347043414135,
+                    "interval": [
+                      -16.638174180263007,
+                      -13.343651250366527
+                    ]
+                  },
+                  "E": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -9.564094718020426,
+                    "interval": [
+                      -11.21742468031981,
+                      -8.034116302271904
+                    ]
+                  }
+                }
+              },
+              "P8_hard0_wind1": {
+                "passed": false,
+                "metrics": {
+                  "D": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": 3.923976581446352,
+                    "interval": [
+                      3.1941300124563963,
+                      4.743206642245426
+                    ]
+                  },
+                  "L": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -15.382267881393592,
+                    "interval": [
+                      -17.842100833567372,
+                      -13.268525543164364
+                    ]
+                  },
+                  "E": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -9.337113660191651,
+                    "interval": [
+                      -10.283544073614673,
+                      -8.426361985154983
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "O_NC": {
+            "passed": false,
+            "panels": {
+              "P6_hard_long_ch1": {
+                "passed": false,
+                "metrics": {
+                  "D": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": 5.702990727450494,
+                    "interval": [
+                      4.942102256610985,
+                      6.425995019501656
+                    ]
+                  },
+                  "L": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -18.810620150446447,
+                    "interval": [
+                      -21.609228914646547,
+                      -16.44178228196648
+                    ]
+                  },
+                  "E": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -8.719591006152434,
+                    "interval": [
+                      -10.184729161306036,
+                      -7.346525834795953
+                    ]
+                  }
+                }
+              },
+              "P8_hard0_wind1": {
+                "passed": false,
+                "metrics": {
+                  "D": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": 4.827458836908717,
+                    "interval": [
+                      3.8819266911155488,
+                      5.828201365671591
+                    ]
+                  },
+                  "L": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -19.715624326070373,
+                    "interval": [
+                      -22.18330402709285,
+                      -17.34381934276032
+                    ]
+                  },
+                  "E": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -8.478621507766324,
+                    "interval": [
+                      -9.375257446053993,
+                      -7.5232234299069285
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "O_SN": {
+            "passed": false,
+            "panels": {
+              "P6_hard_long_ch1": {
+                "passed": false,
+                "metrics": {
+                  "D": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": 4.75969925021846,
+                    "interval": [
+                      3.987321321149779,
+                      5.543273807669677
+                    ]
+                  },
+                  "L": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -17.16688498869045,
+                    "interval": [
+                      -19.67828892695913,
+                      -14.960622925692533
+                    ]
+                  },
+                  "E": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -9.181010699611956,
+                    "interval": [
+                      -10.72479157810726,
+                      -7.676833015088441
+                    ]
+                  }
+                }
+              },
+              "P8_hard0_wind1": {
+                "passed": false,
+                "metrics": {
+                  "D": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": 3.860147990865611,
+                    "interval": [
+                      3.0516569067256025,
+                      4.686763530424645
+                    ]
+                  },
+                  "L": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -18.302808897364848,
+                    "interval": [
+                      -19.91857207449803,
+                      -16.82410689232528
+                    ]
+                  },
+                  "E": {
+                    "defined": 16,
+                    "n_cases": 16,
+                    "clusters": 8,
+                    "mean": -9.190463480499055,
+                    "interval": [
+                      -10.137966850905187,
+                      -8.29540180981901
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "training_updates": 0
+    },
+    "source": [
+      {
+        "path": "主线B_A_逐通道有效统计质量守恒_2026-11-27/DECISION.md",
+        "sha256": "a960b62953c8df299034ef81d863d412bd7cd1b19892ec0585402761e1112b92"
+      },
+      {
+        "path": "主线B_A_逐通道有效统计质量守恒_2026-11-27/VERIFY.json",
+        "sha256": "a6db068b798991980a73b0f9894b6370813ded655514e37bac8037fac518307d"
+      },
+      {
+        "path": "主线B_A_逐通道有效统计质量守恒_2026-11-27/DELIVERY_LOCK.json",
+        "sha256": "6871fe55086374087585a8dab5041ba4692b7945f6a96a8cdcf6abab48779d3e"
+      }
+    ]
+  },
+  "B": {
+    "decision": "HOLD",
+    "verification": {
+      "status": "PASS",
+      "n_waveform_scores": 5382,
+      "max_energy_closure_db": 1.9286549331065747e-15
+    },
+    "source": [
+      {
+        "path": "主线B_B线参考相位闭环_2026-11-27/DECISION.md",
+        "sha256": "049fa1d31fc3319104cb48d2a259cd7e5e462c759ff58c6a2b5e15b384fceac3"
+      },
+      {
+        "path": "主线B_B线参考相位闭环_2026-11-27/VERIFY.json",
+        "sha256": "3bd8600252f2ecae44f232a2d245af11a18d60ca24585c9a1279954d9d3828e6"
+      },
+      {
+        "path": "主线B_B线参考相位闭环_2026-11-27/DELIVERY_LOCK.json",
+        "sha256": "61c5aa2c8434e38f537f7931802c5b8f343e170b73ae217b9b3c16546a0438db"
+      }
+    ]
+  },
+  "C": {
+    "decision": "HOLD",
+    "verification": {
+      "passed": true,
+      "cases": 540,
+      "causal_frames_per_arm": 540,
+      "max_wave_energy_closure_db": 4.440892098500626e-15,
+      "f4_historical_mask_matches": 12
+    },
+    "source": [
+      {
+        "path": "主线B_C双频带参与集合_2026-11-27/DECISION.md",
+        "sha256": "de6e79d26550db8cf006fab1d7f9294f48c2fbed1378a3fe2bd0182e4052e3e4"
+      },
+      {
+        "path": "主线B_C双频带参与集合_2026-11-27/VERIFY.json",
+        "sha256": "c5345391f77a0008e352a78eaf4b00790b9e52bb804bdd0bcc35bbde5831bd18"
+      },
+      {
+        "path": "主线B_C双频带参与集合_2026-11-27/DELIVERY_LOCK.json",
+        "sha256": "4a2e23b17f2b75093a17ad4e5e23c684d1d4de374f0362167c8ad1692286c1bb"
+      }
+    ],
+    "oracle_gate": {
+      "decision": "HOLD",
+      "pilot_triggered": false,
+      "gate_panels": {
+        "RealMAN": [],
+        "D3_pooled": [
+          "P2_wind2_01",
+          "P3_common2_01",
+          "P8_hard0_wind1"
+        ],
+        "FA03_09": []
+      },
+      "raw_margin_retained": true,
+      "training_updates": 0,
+      "fits": 0,
+      "threshold_tuning": 0,
+      "neural_forwards": 0
+    },
+    "stable_loss": {
+      "D3_pooled/P2_wind2_01/stable_loss": {
+        "C1_vs_C0_E": {
+          "mean": -0.8385282205106961,
+          "interval": [
+            -1.0197192130459165,
+            -0.6602358882322661
+          ],
+          "coverage": 90,
+          "denominator": 90,
+          "independent_utterances": 30
+        },
+        "protected_dual_vs_shared_E": {
+          "mean": -0.2694115411665479,
+          "interval": [
+            -0.45819433394376535,
+            -0.10548205622591457
+          ],
+          "coverage": 90,
+          "denominator": 90,
+          "independent_utterances": 30
+        },
+        "strict_cases": 13,
+        "denominator": 90
+      },
+      "D3_pooled/P3_common2_01/stable_loss": {
+        "C1_vs_C0_E": {
+          "mean": -0.4528655935649001,
+          "interval": [
+            -0.7321991794611757,
+            -0.1431840195076618
+          ],
+          "coverage": 90,
+          "denominator": 90,
+          "independent_utterances": 30
+        },
+        "protected_dual_vs_shared_E": {
+          "mean": -0.2675576812737196,
+          "interval": [
+            -0.5034301342544769,
+            -0.07960192927541826
+          ],
+          "coverage": 90,
+          "denominator": 90,
+          "independent_utterances": 30
+        },
+        "strict_cases": 9,
+        "denominator": 90
+      },
+      "D3_pooled/P5_phase_delay1/stable_loss": {
+        "C1_vs_C0_E": {
+          "mean": 0.4344299451596827,
+          "interval": [
+            0.32700288391995525,
+            0.5421895030156076
+          ],
+          "coverage": 90,
+          "denominator": 90,
+          "independent_utterances": 30
+        },
+        "protected_dual_vs_shared_E": {
+          "mean": -0.0066804916840562615,
+          "interval": [
+            -0.016799837647303154,
+            0.0
+          ],
+          "coverage": 90,
+          "denominator": 90,
+          "independent_utterances": 30
+        },
+        "strict_cases": 3,
+        "denominator": 90
+      },
+      "D3_pooled/P8_hard0_wind1/stable_loss": {
+        "C1_vs_C0_E": {
+          "mean": -0.6305770748077194,
+          "interval": [
+            -0.7517981976873834,
+            -0.5066706674133628
+          ],
+          "coverage": 90,
+          "denominator": 90,
+          "independent_utterances": 30
+        },
+        "protected_dual_vs_shared_E": {
+          "mean": -0.05194797691098806,
+          "interval": [
+            -0.1154617778171012,
+            -7.559227378822629e-05
+          ],
+          "coverage": 90,
+          "denominator": 90,
+          "independent_utterances": 30
+        },
+        "strict_cases": 6,
+        "denominator": 90
+      },
+      "RealMAN/P2_wind2_01/stable_loss": {
+        "C1_vs_C0_E": {
+          "coverage": 16,
+          "denominator": 16,
+          "mean": 2.1299262540425823,
+          "interval": [
+            1.7663005844521176,
+            2.4452635301442323
+          ],
+          "clusters": 8
+        },
+        "protected_dual_vs_shared_E": {
+          "coverage": 16,
+          "denominator": 16,
+          "mean": -2.429501218759178e-06,
+          "interval": [
+            -7.288503656277534e-06,
+            0.0
+          ],
+          "clusters": 8
+        },
+        "strict_cases": 1,
+        "denominator": 16
+      },
+      "RealMAN/P3_common2_01/stable_loss": {
+        "C1_vs_C0_E": {
+          "coverage": 16,
+          "denominator": 16,
+          "mean": 3.5453620832299175,
+          "interval": [
+            2.8616026556017338,
+            4.219650813845185
+          ],
+          "clusters": 8
+        },
+        "protected_dual_vs_shared_E": {
+          "coverage": 16,
+          "denominator": 16,
+          "mean": -6.747985077071306e-05,
+          "interval": [
+            -0.00020243955231213917,
+            0.0
+          ],
+          "clusters": 8
+        },
+        "strict_cases": 1,
+        "denominator": 16
+      },
+      "RealMAN/P5_phase_delay1/stable_loss": {
+        "C1_vs_C0_E": {
+          "coverage": 16,
+          "denominator": 16,
+          "mean": -0.03532968084065427,
+          "interval": [
+            -0.04446759441411979,
+            -0.02779749134809692
+          ],
+          "clusters": 8
+        },
+        "protected_dual_vs_shared_E": {
+          "coverage": 16,
+          "denominator": 16,
+          "mean": -0.04947372561008542,
+          "interval": [
+            -0.08592069046951484,
+            -0.01952897596559322
+          ],
+          "clusters": 8
+        },
+        "strict_cases": 10,
+        "denominator": 16
+      },
+      "RealMAN/P8_hard0_wind1/stable_loss": {
+        "C1_vs_C0_E": {
+          "coverage": 16,
+          "denominator": 16,
+          "mean": 2.061825418000247,
+          "interval": [
+            1.6990955684625404,
+            2.4254358871982764
+          ],
+          "clusters": 8
+        },
+        "protected_dual_vs_shared_E": {
+          "coverage": 16,
+          "denominator": 16,
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "clusters": 8
+        },
+        "strict_cases": 0,
+        "denominator": 16
+      },
+      "SMARD/P2_wind2_01/stable_loss": {
+        "C1_vs_C0_E": {
+          "coverage": 2,
+          "denominator": 2,
+          "mean": 0.13484871645205576,
+          "interval": null,
+          "per_case": {
+            "FA03_09": -0.3659874288681646,
+            "MD24_04": 0.6356848617722761
+          }
+        },
+        "protected_dual_vs_shared_E": {
+          "coverage": 2,
+          "denominator": 2,
+          "mean": 0.0,
+          "interval": null,
+          "per_case": {
+            "FA03_09": 0.0,
+            "MD24_04": 0.0
+          }
+        },
+        "strict_cases": 0,
+        "denominator": 2
+      },
+      "SMARD/P3_common2_01/stable_loss": {
+        "C1_vs_C0_E": {
+          "coverage": 2,
+          "denominator": 2,
+          "mean": 0.3829653192089033,
+          "interval": null,
+          "per_case": {
+            "FA03_09": -0.38379647685278684,
+            "MD24_04": 1.1497271152705935
+          }
+        },
+        "protected_dual_vs_shared_E": {
+          "coverage": 2,
+          "denominator": 2,
+          "mean": 0.0,
+          "interval": null,
+          "per_case": {
+            "FA03_09": 0.0,
+            "MD24_04": 0.0
+          }
+        },
+        "strict_cases": 0,
+        "denominator": 2
+      },
+      "SMARD/P5_phase_delay1/stable_loss": {
+        "C1_vs_C0_E": {
+          "coverage": 2,
+          "denominator": 2,
+          "mean": -0.008417216859692211,
+          "interval": null,
+          "per_case": {
+            "FA03_09": -0.01096824604514346,
+            "MD24_04": -0.0058661876742409635
+          }
+        },
+        "protected_dual_vs_shared_E": {
+          "coverage": 2,
+          "denominator": 2,
+          "mean": 0.0,
+          "interval": null,
+          "per_case": {
+            "FA03_09": 0.0,
+            "MD24_04": 0.0
+          }
+        },
+        "strict_cases": 0,
+        "denominator": 2
+      },
+      "SMARD/P8_hard0_wind1/stable_loss": {
+        "C1_vs_C0_E": {
+          "coverage": 2,
+          "denominator": 2,
+          "mean": -0.0026757669168895326,
+          "interval": null,
+          "per_case": {
+            "FA03_09": -0.3340752296628713,
+            "MD24_04": 0.3287236958290922
+          }
+        },
+        "protected_dual_vs_shared_E": {
+          "coverage": 2,
+          "denominator": 2,
+          "mean": 0.0,
+          "interval": null,
+          "per_case": {
+            "FA03_09": 0.0,
+            "MD24_04": 0.0
+          }
+        },
+        "strict_cases": 0,
+        "denominator": 2
+      }
+    }
+  },
+  "D": {
+    "decision": "HOLD_AS_OPERATING_POINT_THEORY",
+    "verification": {
+      "numeric_integrity_passed": true,
+      "passed": false,
+      "healthy_P0_passed": false,
+      "cases": 918,
+      "B0_anchor_max": 0.0,
+      "P0_total": 153,
+      "P0_failed": [
+        {
+          "tag": "D3_00_RT_Low_P0_healthy",
+          "by_mu": {
+            "0.25": 0.0004889790135519942,
+            "0.5": 0.00028796606491491954,
+            "1.0": 0.0,
+            "1.5": 0.00021639445722961524,
+            "2.0": 0.0003994423183538171,
+            "3.0": 0.0007060542278809166,
+            "5.0": 0.0011836314199182652
+          }
+        },
+        {
+          "tag": "D3_01_RT_High_P0_healthy",
+          "by_mu": {
+            "0.25": 0.000450297455936896,
+            "0.5": 0.0002097267165169698,
+            "1.0": 0.0,
+            "1.5": 0.0001282178334743615,
+            "2.0": 0.00022918199567354043,
+            "3.0": 0.00037930336214547604,
+            "5.0": 0.0005707822440773648
+          }
+        },
+        {
+          "tag": "D3_06_RT_Low_P0_healthy",
+          "by_mu": {
+            "0.25": 0.00027607866038975706,
+            "0.5": 0.0001265430907848284,
+            "1.0": 0.0,
+            "1.5": 6.0309917497299254e-05,
+            "2.0": 9.685127530973482e-05,
+            "3.0": 0.0001395308161072323,
+            "5.0": 0.00017992503623063595
+          }
+        },
+        {
+          "tag": "D3_06_RT_Mid_P0_healthy",
+          "by_mu": {
+            "0.25": 0.00029418102804088577,
+            "0.5": 0.0001757279388554184,
+            "1.0": 0.0,
+            "1.5": 0.0001438546731645108,
+            "2.0": 0.00027097635718847067,
+            "3.0": 0.0004954521210597798,
+            "5.0": 0.0008660769636795367
+          }
+        },
+        {
+          "tag": "D3_08_RT_Low_P0_healthy",
+          "by_mu": {
+            "0.25": 0.00017510690247972906,
+            "0.5": 7.881230778069358e-05,
+            "1.0": 0.0,
+            "1.5": 3.5510635936228445e-05,
+            "2.0": 5.602317714668384e-05,
+            "3.0": 7.902311339478367e-05,
+            "5.0": 0.00010134848083280773
+          }
+        },
+        {
+          "tag": "D3_08_RT_High_P0_healthy",
+          "by_mu": {
+            "0.25": 0.0002728206817529733,
+            "0.5": 0.00015178226527082662,
+            "1.0": 0.0,
+            "1.5": 0.00010290077952738422,
+            "2.0": 0.00018230932276500187,
+            "3.0": 0.0003001647629487052,
+            "5.0": 0.00045143749011945246
+          }
+        },
+        {
+          "tag": "D3_18_RT_Mid_P0_healthy",
+          "by_mu": {
+            "0.25": 0.00038581684486770204,
+            "0.5": 0.00020699167928048094,
+            "1.0": 0.0,
+            "1.5": 0.0001517630651858468,
+            "2.0": 0.0002735856139167679,
+            "3.0": 0.0005002710065484693,
+            "5.0": 0.0008742238142961274
+          }
+        },
+        {
+          "tag": "D3_18_RT_High_P0_healthy",
+          "by_mu": {
+            "0.25": 0.0008928032794579162,
+            "0.5": 0.0005131845161485092,
+            "1.0": 0.0,
+            "1.5": 0.0003840580002232464,
+            "2.0": 0.0007031247246947828,
+            "3.0": 0.0012269279945245487,
+            "5.0": 0.0020159062522820004
+          }
+        },
+        {
+          "tag": "D3_20_RT_Low_P0_healthy",
+          "by_mu": {
+            "0.25": 0.0007747360339159896,
+            "0.5": 0.0004136719623686839,
+            "1.0": 0.0,
+            "1.5": 0.00024709810692160813,
+            "2.0": 0.00042217793431666324,
+            "3.0": 0.0006692997644545083,
+            "5.0": 0.0009905411873875093
+          }
+        },
+        {
+          "tag": "D3_20_RT_High_P0_healthy",
+          "by_mu": {
+            "0.25": 0.001992628862343077,
+            "0.5": 0.0010380794358371657,
+            "1.0": 0.0,
+            "1.5": 0.0005666320159878309,
+            "2.0": 0.0009312553254714785,
+            "3.0": 0.0013869868838109504,
+            "5.0": 0.001878683191994808
+          }
+        },
+        {
+          "tag": "D3_23_RT_Low_P0_healthy",
+          "by_mu": {
+            "0.25": 0.00022681331552949568,
+            "0.5": 0.00011599222983569657,
+            "1.0": 0.0,
+            "1.5": 8.636649153864924e-05,
+            "2.0": 0.0001582724094592522,
+            "3.0": 0.00028058733718273107,
+            "5.0": 0.0004912459430116648
+          }
+        },
+        {
+          "tag": "D3_23_RT_Mid_P0_healthy",
+          "by_mu": {
+            "0.25": 0.00031521647774862007,
+            "0.5": 0.00017791392299368672,
+            "1.0": 0.0,
+            "1.5": 0.00012882322845863842,
+            "2.0": 0.0002330174482157825,
+            "3.0": 0.00040020912775727124,
+            "5.0": 0.0006595785525899929
+          }
+        },
+        {
+          "tag": "D3_23_RT_High_P0_healthy",
+          "by_mu": {
+            "0.25": 0.0003291729758215403,
+            "0.5": 0.00018732046070124879,
+            "1.0": 0.0,
+            "1.5": 0.00013616959127087797,
+            "2.0": 0.00025134426752305896,
+            "3.0": 0.00043951736615776334,
+            "5.0": 0.0007138492740508366
+          }
+        },
+        {
+          "tag": "D3_24_RT_Low_P0_healthy",
+          "by_mu": {
+            "0.25": 0.0003491903813273359,
+            "0.5": 0.00017254379026247324,
+            "1.0": 0.0,
+            "1.5": 8.869672241078146e-05,
+            "2.0": 0.0001435186487987959,
+            "3.0": 0.00022222792349419623,
+            "5.0": 0.0003222576913248908
+          }
+        },
+        {
+          "tag": "D3_24_RT_High_P0_healthy",
+          "by_mu": {
+            "0.25": 0.0005620335244915923,
+            "0.5": 0.0003159561237932654,
+            "1.0": 0.0,
+            "1.5": 0.00021577635450139177,
+            "2.0": 0.00038221627176579097,
+            "3.0": 0.0006302318663982272,
+            "5.0": 0.0009509356860512637
+          }
+        },
+        {
+          "tag": "D3_25_RT_High_P0_healthy",
+          "by_mu": {
+            "0.25": 0.0007755177886746452,
+            "0.5": 0.00036171575273686424,
+            "1.0": 0.0,
+            "1.5": 0.00017835768420889882,
+            "2.0": 0.0002959172523776289,
+            "3.0": 0.0004651278441518546,
+            "5.0": 0.000666922455260926
+          }
+        }
+      ],
+      "worst_closure_db": 5.303801066043082e-15
+    },
+    "source": [
+      {
+        "path": "主线B_D线活动子阵工作点Pareto_2026-11-27/DECISION.md",
+        "sha256": "185975b10deb71d3840f91211a303c57617caebdf9b08d903215f31b41455998"
+      },
+      {
+        "path": "主线B_D线活动子阵工作点Pareto_2026-11-27/VERIFY.json",
+        "sha256": "28d44f4774d94d1ead58facd2711934577a699d6685e9c826246cdec54abbe4f"
+      },
+      {
+        "path": "主线B_D线活动子阵工作点Pareto_2026-11-27/DELIVERY_LOCK.json",
+        "sha256": "7f298b75fc2002cfeea0c04cf1140279d15907734b17be66e85aa886a696dd2d"
+      }
+    ]
+  }
+}

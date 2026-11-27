@@ -1,0 +1,97 @@
+{
+  "verification": {
+    "passed": true,
+    "cases": 72,
+    "scores": {
+      "archive_endpoints": 144,
+      "wave_metrics": 2160,
+      "matched": 540
+    },
+    "score_max_error_db": 1.3322676295501878e-14,
+    "exact_healthy": 18,
+    "prefix_frames": 553,
+    "prefix_max": 0.0,
+    "timed_frames": 2010,
+    "stream_parity_cases": 22,
+    "stream_max": {
+      "wave": 0.0,
+      "phase": 0.0,
+      "field": 0.0
+    },
+    "blas_threads": 1,
+    "wave_equality_by_window": {
+      "P6_hard_long_ch1": {
+        "full": {
+          "cases": 18,
+          "max_abs": 0.0
+        },
+        "stable_loss": {
+          "cases": 18,
+          "max_abs": 0.0
+        },
+        "rejoin256": {
+          "cases": 18,
+          "max_abs": 0.0
+        },
+        "rejoin_event": {
+          "cases": 18,
+          "max_abs": 0.0
+        }
+      },
+      "P9_k3_common3_low": {
+        "full": {
+          "cases": 18,
+          "max_abs": 0.0
+        },
+        "stable_loss": {
+          "cases": 18,
+          "max_abs": 0.0
+        }
+      },
+      "P10_common_all": {
+        "full": {
+          "cases": 18,
+          "max_abs": 0.0019739874934434037
+        },
+        "stable_loss": {
+          "cases": 18,
+          "max_abs": 0.0
+        }
+      }
+    },
+    "training_updates": 0,
+    "fits": 0,
+    "threshold_tuning": 0,
+    "neural_forwards": 0
+  },
+  "historical_single_thread_rtf": {
+    "frames": 2010,
+    "mean_ms": 1.7148167164179107,
+    "p50_ms": 1.71665,
+    "p95_ms": 2.2043999999999997,
+    "p99_ms": 2.8100790000000004,
+    "max_ms": 11.3919,
+    "rtf": 0.10717604477611942,
+    "over_16ms": 0,
+    "over_16ms_fraction": 0.0
+  },
+  "historical_warmup_frames": 50,
+  "sources": [
+    {
+      "path": "主线B_SPP补测与流式核验_2026-11-27/VERIFY.json",
+      "sha256": "5a7e793d8bdf94afadb95a8bc5db38bd0ceb9409d47b9edf85c530d763666f5f"
+    },
+    {
+      "path": "主线B_SPP补测与流式核验_2026-11-27/RTF_SINGLE_THREAD.json",
+      "sha256": "9104d2f2c056faf028ef8649ccfd10f3ae4113081bf083f121b8dc8b8abce232"
+    },
+    {
+      "path": "主线B_SPP补测与流式核验_2026-11-27/结果与论文口径.md",
+      "sha256": "813f141d08ed664cf48433c6775e0126cecfdd673db1920509d64eca77e2d369"
+    },
+    {
+      "path": "主线B_SPP补测与流式核验_2026-11-27/DELIVERY_LOCK.json",
+      "sha256": "d59a52278ab93c247f6158297eb0a5383ea64457a2fe544c3b8bc540694dfe39"
+    }
+  ]
+}

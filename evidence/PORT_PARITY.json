@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "fixture_count": 12,
+  "frames": 3012,
+  "max_absolute": {
+    "wave": 0.0,
+    "field": 0.0,
+    "phase": 0.0
+  },
+  "activity_masks_exact": true,
+  "present_masks_exact": true,
+  "entry_point_max_absolute_error": 0.0,
+  "fixtures": [
+    {
+      "platform": "RealMAN",
+      "panel": "P0_healthy",
+      "frames": 251
+    },
+    {
+      "platform": "RealMAN",
+      "panel": "P2_wind2_01",
+      "frames": 251
+    },
+    {
+      "platform": "RealMAN",
+      "panel": "P5_phase_delay1",
+      "frames": 251
+    },
+    {
+      "platform": "RealMAN",
+      "panel": "P8_hard0_wind1",
+      "frames": 251
+    },
+    {
+      "platform": "SMARD",
+      "panel": "P0_healthy",
+      "frames": 251
+    },
+    {
+      "platform": "SMARD",
+      "panel": "P2_wind2_01",
+      "frames": 251
+    },
+    {
+      "platform": "SMARD",
+      "panel": "P5_phase_delay1",
+      "frames": 251
+    },
+    {
+      "platform": "SMARD",
+      "panel": "P8_hard0_wind1",
+      "frames": 251
+    },
+    {
+      "platform": "SMARD",
+      "panel": "P0_healthy",
+      "frames": 251
+    },
+    {
+      "platform": "SMARD",
+      "panel": "P2_wind2_01",
+      "frames": 251
+    },
+    {
+      "platform": "SMARD",
+      "panel": "P5_phase_delay1",
+      "frames": 251
+    },
+    {
+      "platform": "SMARD",
+      "panel": "P8_hard0_wind1",
+      "frames": 251
+    }
+  ],
+  "python": "3.10.21",
+  "numpy": "1.26.4"
+}
